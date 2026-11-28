@@ -212,8 +212,8 @@ const subscribeNever = () => () => {}
 const useToday = () => useSyncExternalStore(subscribeNever, () => isoDay(new Date()), () => "")
 
 /* The preferred time as a list: every half hour, plus "Cualquier hora" (it is optional). They are preferences, not slots: the spa confirms the real one. */
-const TIME_OPTIONS: string[] = Array.from({ length: 25 }, (_, i) => {
-  const mins = 8 * 60 + i * 30   // 8:00 AM … 8:00 PM
+const TIME_OPTIONS: string[] = Array.from({ length: 20 }, (_, i) => {
+  const mins = 9 * 60 + 30 + i * 30   // the spa's hours: 9:30 AM … 7:00 PM
   const h = Math.floor(mins / 60)
   return `${h % 12 || 12}:${mins % 60 === 0 ? "00" : "30"} ${h >= 12 ? "PM" : "AM"}`
 })
