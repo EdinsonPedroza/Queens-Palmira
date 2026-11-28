@@ -65,21 +65,23 @@ export function SpaHero() {
       {/* ── Copy ── (phone/tablet: under the photo; lg+: a frosted-crema card over the right of the photo) */}
       <div className="relative z-20 mt-[47svh] px-6 pb-24 pt-2 md:mt-[52svh] md:px-10 lg:absolute lg:right-[4.5vw] lg:top-[51%] lg:mt-0 lg:w-[max(35vw,24.5rem)] lg:max-w-[660px] lg:-translate-y-1/2 lg:rounded-[2rem] lg:bg-[color-mix(in_oklab,var(--crema)_82%,transparent)] lg:px-[3vw] lg:py-[3.2vw] lg:shadow-[0_30px_60px_-34px_color-mix(in_oklab,var(--ink)_55%,transparent)] lg:backdrop-blur-md">
         <div>
-          <p
-            className="hero-fade-up mb-3 text-[11px] font-medium uppercase tracking-[0.3em] text-ink lg:mb-[1.6vw] lg:text-[clamp(9px,0.85vw,13px)]"
-            style={{ animationDelay: "0.4s" }}
-          >
-            Queens Spa
-          </p>
           <h1
             id="spa-hero-title"
             className="font-display text-[clamp(2.7rem,12.5vw,3.6rem)] uppercase leading-[0.88] tracking-[-0.025em] text-ink md:text-[clamp(3.4rem,9vw,5.2rem)] lg:whitespace-nowrap lg:text-[clamp(1.9rem,3.6vw,4.4rem)]"
           >
+            {/* Part of the h1 so it says what and where (SEO); it looks like the small line above the title */}
+            <span
+              data-eyebrow
+              className="hero-fade-up mb-3 block whitespace-normal text-[11px] font-medium uppercase leading-[1.5] tracking-[0.3em] text-ink lg:mb-[1.6vw] lg:text-[clamp(9px,0.85vw,13px)]"
+              style={{ animationDelay: "0.4s" }}
+            >
+              Spa de uñas en Palmira
+            </span>{" "}
             <span className="block overflow-hidden pb-[0.04em]">
               <span className="hero-rise block font-bold" style={{ animationDelay: "0.15s" }}>
                 Elegancia
               </span>
-            </span>
+            </span>{" "}
             <span className="block overflow-hidden pb-[0.1em]">
               <span className="hero-rise block font-bold" style={{ animationDelay: "0.25s" }}>
                 en tus manos.

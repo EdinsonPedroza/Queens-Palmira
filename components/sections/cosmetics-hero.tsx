@@ -70,21 +70,23 @@ export function CosmeticsHero() {
       <div className="relative z-20 mt-[47svh] px-6 pb-24 pt-2 md:mt-[52svh] md:px-10 lg:absolute lg:right-[8.5vw] lg:top-[63%] lg:mt-0 lg:w-[30vw] lg:-translate-y-1/2 lg:p-0">
         {/* Eyebrow + title (lg+: sit above the paragraph, anchored to it; below lg: in the flow). The whole title is the ink colour (the client's reference). */}
         <div className="lg:absolute lg:bottom-full lg:left-0 lg:mb-[0.4vw]">
-          <p
-            className="hero-fade-up mb-3 text-[11px] font-medium uppercase tracking-[0.3em] text-ink/80 lg:mb-[0.9vw] lg:text-[clamp(9px,0.85vw,13px)]"
-            style={{ animationDelay: "0.4s" }}
-          >
-            Belleza que inspira
-          </p>
           <h1
             id="cosmetics-hero-title"
             className="font-display text-[clamp(2.7rem,12.5vw,3.6rem)] uppercase leading-[0.88] tracking-[-0.025em] text-ink md:text-[clamp(3.4rem,9vw,5.2rem)] lg:whitespace-nowrap lg:text-[clamp(2.1rem,4.4vw,5.75rem)]"
           >
+            {/* Part of the h1 so it says what and where (SEO); it looks like the small line above the title */}
+            <span
+              data-eyebrow
+              className="hero-fade-up mb-3 block whitespace-normal text-[11px] font-medium uppercase leading-[1.5] tracking-[0.3em] text-ink/80 lg:mb-[0.9vw] lg:text-[clamp(9px,0.85vw,13px)]"
+              style={{ animationDelay: "0.4s" }}
+            >
+              Maquillaje y cosméticos en Palmira
+            </span>{" "}
             <span className="block overflow-hidden pb-[0.04em]">
               <span className="hero-rise block font-bold" style={{ animationDelay: "0.15s" }}>
                 Brilla como
               </span>
-            </span>
+            </span>{" "}
             <span className="block overflow-hidden pb-[0.1em]">
               <span className="hero-rise block font-bold" style={{ animationDelay: "0.25s" }}>
                 reina.

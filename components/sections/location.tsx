@@ -46,15 +46,15 @@ const COPY: Record<VenueKey, {
 }> = {
   cosmetics: {
     theme: "light",
-    title: "Nuestra sede en",
+    title: "Tu tienda de cosméticos en",
     place: "Unicentro Palmira",
     lead: "Ven y vive la experiencia Queens en persona. Te esperamos con un espacio pensado para consentirte.",
     cta: { href: WA_VISIT, label: "Confirmar disponibilidad" },
   },
   spa: {
     theme: "light",
-    title: "Nuestro spa en",
-    place: "Alameda",
+    title: "Tu spa de uñas en",
+    place: "Palmira",
     lead: "Una casa aparte de la tienda, pensada para consentir tus uñas. Reserva tu cita y te esperamos con todo listo.",
     cta: { href: WA_SPA, label: "Reservar mi cita" },
   },
