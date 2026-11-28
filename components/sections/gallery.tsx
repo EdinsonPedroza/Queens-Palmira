@@ -22,10 +22,10 @@ interface GalleryImage {
 
 const IMAGES: GalleryImage[] = [
   { src: "/images/cosmetics/store-andres.webp", pos: "50% 0%", alt: "Andrés, de Queens Cosmetics, aplicándose rubor con una brocha rosada", href: "/quienes-somos", cta: "Conoce más de Queens" },
-  { src: "/images/cosmetics/store-neon-logo.webp", pos: "50% 34%", alt: "Isotipo de Queens en neón dentro de la tienda" },
-  { src: "/images/cosmetics/store-shelves.webp", pos: "62% 42%", alt: "Estantes con maquillaje y skincare de marcas originales" },
-  { src: "/images/cosmetics/store-counter.webp", pos: "50% 62%", alt: "Mostrador de la tienda con labiales y accesorios" },
-  { src: "/images/cosmetics/store-makeup.webp", pos: "38% 46%", alt: "Estantes de maquillaje junto a la pared lila" },
+  { src: "/images/cosmetics/tienda-isotipo.webp", pos: "50% 31%", alt: "Isotipo de Queens en neón junto a los estantes de la tienda" },
+  { src: "/images/cosmetics/tienda-cabello.webp", pos: "50% 72%", alt: "Estantes de productos para el cabello en la tienda" },
+  { src: "/images/cosmetics/tienda-arco.webp", pos: "50% 62%", alt: "Estantes de maquillaje y el arco iluminado de la tienda" },
+  { src: "/images/cosmetics/tienda-letrero.webp", pos: "50% 40%", alt: "Letrero de Queens en neón bajo el arco lila" },
 ]
 
 /* Each photo flies in from its own direction (`tile-in` in globals.css reads these as --from-x / --from-y). The photos are visible in the HTML and the entrance is CSS: see hooks/use-seen.ts. */
