@@ -37,19 +37,19 @@ const CELLS = "grid gap-px p-px bg-[color-mix(in_oklab,var(--ink)_12%,transparen
 /* ── Shop photos are real; the spa one is still a placeholder (plus: the team and the clients) ── */
 const SNAPSHOTS = [
   {
-    src: "/images/cosmetics/store-makeup.webp",
+    src: "/images/cosmetics/tienda-letrero.webp",
     caption: "Te asesoramos con calma",
-    pos: "38% 46%",
+    pos: "50% 42%",
     className: "mt-8 md:mt-12",
   },
   {
-    src: "/images/cosmetics/store-neon-logo.webp",
+    src: "/images/cosmetics/tienda-isotipo.webp",
     caption: "Pasa, estás en casa",
     pos: "50% 36%",
     className: "",
   },
   {
-    src: "/images/cosmetics/store-counter.webp",
+    src: "/images/cosmetics/tienda-arco.webp",
     caption: "Tu color favorito",
     pos: "50% 60%",
     className: "mt-4 md:mt-24",
