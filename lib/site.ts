@@ -84,8 +84,8 @@ export const VENUES: Record<"cosmetics" | "spa", Venue> = {
     region: "Palmira, Valle del Cauca",
     phone: "+57 310 387 9484",
     whatsapp: "573103879484",
-    hours: ["Lunes a Domingo", "Con cita previa"],
-    hoursShort: "Lun a Dom · con cita",
+    hours: ["Lunes a Domingo", "9:30 AM – 7:00 PM"],
+    hoursShort: "Lun a Dom · 9:30 AM – 7 PM",
     note: "Con cita previa",
     service:
       "Manicure y pedicure, esmaltado semipermanente, uñas en gel y acrílico, siempre con cita previa. Un espacio tranquilo para que tus manos y pies salgan impecables.",

@@ -196,7 +196,10 @@ const jsonLd = [
       addressRegion: "Valle del Cauca",
       addressCountry: "CO",
     },
-    // No geo: we have no exact coordinates for the spa's new address (Alameda). No opening hours either: the spa works by appointment, every day, and has no fixed hours.
+    // No geo: we have no exact coordinates for the spa's new address (Alameda).
+    openingHoursSpecification: [
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ALL_DAYS, opens: "09:30", closes: "19:00" },
+    ],
   },
 ]
 
